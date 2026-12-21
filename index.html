@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f5f0" />
+    <meta name="description" content="Aprende algo nuevo cada día con lecciones breves de conocimientos generales." />
+    <title>Curio — Aprende algo nuevo cada día</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Curio, inicio"><span class="brand-mark">c</span><span>curio</span></a>
+      <div class="topbar-note"><span class="status-dot"></span> Un poco de curiosidad cada día</div>
+      <a class="about-link" href="#como-funciona">Cómo funciona <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="inicio" class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> TU PAUSA PARA APRENDER</p>
+          <h1 id="page-title">El mundo es grande.<br /><span>Aprende algo nuevo.</span></h1>
+          <p class="intro-text">Ideas interesantes, explicadas en unos minutos. Lee, responde y guarda lo que aprendiste.</p>
+        </div>
+        <div class="daily-stamp"><span class="stamp-label">TU CÁPSULA DE HOY</span><strong id="today-date"></strong><span class="stamp-icon" aria-hidden="true">✳</span></div>
+      </section>
+
+      <section class="dashboard" aria-label="Tu progreso">
+        <div class="progress-card">
+          <div class="progress-copy"><span class="progress-label">TU RUTA DE APRENDIZAJE</span><strong><span id="learned-count">0</span> <span class="progress-muted">lecciones aprendidas</span></strong></div>
+          <div class="progress-track" role="progressbar" aria-label="Lecciones aprendidas" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="progress-fill"></span></div>
+          <span class="progress-caption" id="progress-caption">Cada respuesta suma. ¡Empecemos!</span>
+        </div>
+        <div class="mini-stat"><span class="mini-stat-icon" aria-hidden="true">↗</span><div><span class="progress-label">TIEMPO DE LECTURA</span><strong>~3 min <span class="progress-muted">por cápsula</span></strong></div></div>
+      </section>
+
+      <section class="learning-area" aria-label="Lecciones">
+        <div class="section-heading">
+          <div><p class="eyebrow">EXPLORA A TU RITMO</p><h2>Una idea para llevarte</h2></div>
+          <span class="lesson-counter" id="lesson-counter">01 / 08</span>
+        </div>
+        <nav class="filters" aria-label="Filtrar por tema" id="filters"></nav>
+        <article class="lesson-card" id="lesson-card" aria-live="polite"></article>
+      </section>
+
+      <section class="how-it-works" id="como-funciona">
+        <div class="how-number">01—03</div>
+        <div><h2>Pequeñas ideas, grandes conexiones.</h2><p>Lee una cápsula, comprueba lo que recuerdas con una pregunta y vuelve cuando quieras. Tu progreso se guarda en este dispositivo.</p></div>
+        <span class="how-decoration" aria-hidden="true">✳</span>
+      </section>
+      <footer><span class="brand footer-brand"><span class="brand-mark">c</span><span>curio</span></span><span>Aprender también puede ser una pausa.</span></footer>
+    </main>
+  </body>
+</html>
