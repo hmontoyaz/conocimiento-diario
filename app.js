@@ -192,7 +192,7 @@ function checkAnswer(lesson, answerButtons) {
   hasAnswered = true;
   const correct = selectedAnswer === lesson.correct;
   const feedback = document.getElementById("feedback");
-  feedback.textContent = correct ? lesson.explanation : `No exactamente. ${lesson.explanation}`;
+  feedback.textContent = correct ? lesson.explanation : `No exactamente. La respuesta correcta era «${lesson.answers[lesson.correct]}». ${lesson.takeaway}`;
   if (!correct) feedback.classList.add("error");
   answerButtons.forEach((button, index) => {
     button.disabled = true;
